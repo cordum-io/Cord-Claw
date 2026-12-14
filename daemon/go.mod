@@ -6,7 +6,7 @@ toolchain go1.26.10
 
 require (
 	github.com/cordum-io/cap/v2 v2.17.0
-	go.etcd.io/bbolt v1.5.0
+	go.etcd.io/bbolt v1.5.1
 	golang.org/x/text v0.43.0
 	google.golang.org/grpc v1.84.0
 	google.golang.org/protobuf v1.36.12
